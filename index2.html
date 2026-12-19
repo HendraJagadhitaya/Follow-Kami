@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+  <title>Follow Kami untuk Mendaftar</title>
+  <style>
+    * { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: #fafafa;
+      color: #222;
+      margin: 0;
+      padding: 24px 20px 40px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      min-height: 100vh;
+    }
+    .card {
+      width: 100%;
+      max-width: 420px;
+      background: #fff;
+      border-radius: 20px;
+      padding: 28px 22px;
+      box-shadow: 0 4px 24px rgba(0,0,0,0.06);
+    }
+    h1 {
+      font-size: 22px;
+      margin: 0 0 6px;
+      text-align: center;
+    }
+    .sub {
+      color: #666;
+      font-size: 14px;
+      text-align: center;
+      margin: 0 0 24px;
+      line-height: 1.5;
+    }
+    .step {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-size: 13px;
+      color: #555;
+      margin-bottom: 16px;
+      line-height: 1.4;
+    }
+    .step .num {
+      flex: 0 0 22px;
+      height: 22px;
+      border-radius: 50%;
+      background: #eee;
+      color: #888;
+      font-size: 12px;
+      font-weight: 700;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+    .btn {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      width: 100%;
+      padding: 16px;
+      margin-bottom: 12px;
+      border-radius: 14px;
+      text-decoration: none;
+      font-weight: 600;
+      font-size: 16px;
+      color: #fff;
+      background: linear-gradient(45deg, #f09433, #e6683c, #dc2743, #cc2366, #bc1888);
+      transition: transform .1s ease, opacity .2s ease;
+    }
+    .btn:active { transform: scale(0.98); }
+    .btn.done {
+      background: #e8f5e9;
+      color: #2e7d32;
+      border: 1.5px solid #a5d6a7;
+    }
+    .btn .check {
+      display: none;
+      font-size: 18px;
+    }
+    .btn.done .check { display: inline; }
+    .btn .ig-icon {
+      width: 20px;
+      height: 20px;
+      fill: currentColor;
+    }
+    .btn.done .ig-icon { display: none; }
+
+    .finish {
+      display: none;
+      margin-top: 8px;
+      padding: 16px;
+      border-radius: 14px;
+      background: #e8f5e9;
+      color: #2e7d32;
+      font-size: 14px;
+      text-align: center;
+      line-height: 1.5;
+    }
+    .finish.show { display: block; }
+
+    .note {
+      margin-top: 18px;
+      font-size: 12px;
+      color: #999;
+      text-align: center;
+      line-height: 1.5;
+    }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <h1>Follow Kedua Akun Kami</h1>
+    <p class="sub">Selesaikan 2 langkah di bawah ini untuk melanjutkan pendaftaran.</p>
+
+    <div class="step">
+      <span class="num">1</span>
+      <span>Klik tombol pertama, lalu tekan <b>Follow</b> di aplikasi Instagram.</span>
+    </div>
+    <div class="step">
+      <span class="num">2</span>
+      <span>Kembali ke halaman ini, lalu klik tombol kedua dan tekan <b>Follow</b>.</span>
+    </div>
+
+    <a class="btn" id="btn1"
+       href="https://www.instagram.com/hensmovie_"
+       target="_blank" rel="noopener">
+      <svg class="ig-icon" viewBox="0 0 24 24"><path d="M12 2.2c3.2 0 3.6 0 4.8.1 1.2.1 1.8.2 2.2.4.6.2 1 .5 1.4.9.4.4.7.8.9 1.4.2.4.4 1 .4 2.2.1 1.2.1 1.6.1 4.8s0 3.6-.1 4.8c-.1 1.2-.2 1.8-.4 2.2-.2.6-.5 1-.9 1.4-.4.4-.8.7-1.4.9-.4.2-1 .4-2.2.4-1.2.1-1.6.1-4.8.1s-3.6 0-4.8-.1c-1.2-.1-1.8-.2-2.2-.4-.6-.2-1-.5-1.4-.9-.4-.4-.7-.8-.9-1.4-.2-.4-.4-1-.4-2.2C2.2 15.6 2.2 15.2 2.2 12s0-3.6.1-4.8c.1-1.2.2-1.8.4-2.2.2-.6.5-1 .9-1.4.4-.4.8-.7 1.4-.9.4-.2 1-.4 2.2-.4C8.4 2.2 8.8 2.2 12 2.2zm0 1.8c-3.1 0-3.5 0-4.7.1-1.1.1-1.7.2-2.1.4-.5.2-.9.4-1.2.8-.3.3-.5.7-.8 1.2-.2.4-.3 1-.4 2.1-.1 1.2-.1 1.6-.1 4.7s0 3.5.1 4.7c.1 1.1.2 1.7.4 2.1.2.5.4.9.8 1.2.3.3.7.5 1.2.8.4.2 1 .3 2.1.4 1.2.1 1.6.1 4.7.1s3.5 0 4.7-.1c1.1-.1 1.7-.2 2.1-.4.5-.2.9-.4 1.2-.8.3-.3.5-.7.8-1.2.2-.4.3-1 .4-2.1.1-1.2.1-1.6.1-4.7s0-3.5-.1-4.7c-.1-1.1-.2-1.7-.4-2.1-.2-.5-.4-.9-.8-1.2-.3-.3-.7-.5-1.2-.8-.4-.2-1-.3-2.1-.4-1.2-.1-1.6-.1-4.7-.1zm0 3.1a5 5 0 1 1 0 10 5 5 0 0 1 0-10zm0 1.8a3.2 3.2 0 1 0 0 6.4 3.2 3.2 0 0 0 0-6.4zm5.2-1.9a1.2 1.2 0 1 1 0 2.4 1.2 1.2 0 0 1 0-2.4z"/></svg>
+      Follow @hensmovie_
+      <span class="check">✓</span>
+    </a>
+
+    <a class="btn" id="btn2"
+       href="https://www.instagram.com/hensmoviestudio"
+       target="_blank" rel="noopener">
+      <svg class="ig-icon" viewBox="0 0 24 24"><path d="M12 2.2c3.2 0 3.6 0 4.8.1 1.2.1 1.8.2 2.2.4.6.2 1 .5 1.4.9.4.4.7.8.9 1.4.2.4.4 1 .4 2.2.1 1.2.1 1.6.1 4.8s0 3.6-.1 4.8c-.1 1.2-.2 1.8-.4 2.2-.2.6-.5 1-.9 1.4-.4.4-.8.7-1.4.9-.4.2-1 .4-2.2.4-1.2.1-1.6.1-4.8.1s-3.6 0-4.8-.1c-1.2-.1-1.8-.2-2.2-.4-.6-.2-1-.5-1.4-.9-.4-.4-.7-.8-.9-1.4-.2-.4-.4-1-.4-2.2C2.2 15.6 2.2 15.2 2.2 12s0-3.6.1-4.8c.1-1.2.2-1.8.4-2.2.2-.6.5-1 .9-1.4.4-.4.8-.7 1.4-.9.4-.2 1-.4 2.2-.4C8.4 2.2 8.8 2.2 12 2.2zm0 1.8c-3.1 0-3.5 0-4.7.1-1.1.1-1.7.2-2.1.4-.5.2-.9.4-1.2.8-.3.3-.5.7-.8 1.2-.2.4-.3 1-.4 2.1-.1 1.2-.1 1.6-.1 4.7s0 3.5.1 4.7c.1 1.1.2 1.7.4 2.1.2.5.4.9.8 1.2.3.3.7.5 1.2.8.4.2 1 .3 2.1.4 1.2.1 1.6.1 4.7.1s3.5 0 4.7-.1c1.1-.1 1.7-.2 2.1-.4.5-.2.9-.4 1.2-.8.3-.3.5-.7.8-1.2.2-.4.3-1 .4-2.1.1-1.2.1-1.6.1-4.7s0-3.5-.1-4.7c-.1-1.1-.2-1.7-.4-2.1-.2-.5-.4-.9-.8-1.2-.3-.3-.7-.5-1.2-.8-.4-.2-1-.3-2.1-.4-1.2-.1-1.6-.1-4.7-.1zm0 3.1a5 5 0 1 1 0 10 5 5 0 0 1 0-10zm0 1.8a3.2 3.2 0 1 0 0 6.4 3.2 3.2 0 0 0 0-6.4zm5.2-1.9a1.2 1.2 0 1 1 0 2.4 1.2 1.2 0 0 1 0-2.4z"/></svg>
+      Follow @hensmoviestudio
+      <span class="check">✓</span>
+    </a>
+
+    <div class="finish" id="finish">
+      🎉 Terima kasih sudah follow kedua akun kami!<br>
+      Sekarang kamu bisa melanjutkan pendaftaran.
+    </div>
+
+    <p class="note">
+      Setelah menekan Follow di Instagram, kembali ke halaman ini.<br>
+      Status tombol akan otomatis diperbarui.
+    </p>
+  </div>
+
+  <script>
+    (function () {
+      var KEY = 'follow_status_v1';
+      var status = { b1: false, b2: false };
+
+      try {
+        var saved = JSON.parse(localStorage.getItem(KEY) || '{}');
+        status.b1 = !!saved.b1;
+        status.b2 = !!saved.b2;
+      } catch (e) {}
+
+      var btn1 = document.getElementById('btn1');
+      var btn2 = document.getElementById('btn2');
+      var finish = document.getElementById('finish');
+
+      function render() {
+        btn1.classList.toggle('done', status.b1);
+        btn2.classList.toggle('done', status.b2);
+        btn1.querySelector('span.check') && (btn1.childNodes[0]);
+        finish.classList.toggle('show', status.b1 && status.b2);
+      }
+
+      function mark(which) {
+        status[which] = true;
+        try { localStorage.setItem(KEY, JSON.stringify(status)); } catch (e) {}
+        render();
+      }
+
+      btn1.addEventListener('click', function () { mark('b1'); });
+      btn2.addEventListener('click', function () { mark('b2'); });
+
+      // Saat pengguna kembali dari aplikasi Instagram (tab kembali aktif)
+      document.addEventListener('visibilitychange', function () {
+        if (document.visibilityState === 'visible') {
+          render();
+        }
+      });
+
+      render();
+    })();
+  </script>
+</body>
+</html>
